@@ -47,3 +47,13 @@ by SubspaceAudio <juhani.junkala@musician.org>, CC0.
 
 - [Mozilla's Fira type family](http://mozilla.github.io/Fira), Mozilla
   Foundation and Telefonica S.A., SIL Open Font License 1.1.
+
+## Open Web Arcade build
+
+This fork is the source of the hosted copy at https://openwebarcade.com/games/moon-dragoon. The game is unchanged. The static build is the project's own `HTML5` export preset, made with Godot 3.6.3 and its web (non-threaded) export templates:
+
+```
+godot --path . --export "HTML5" dist/index.html
+```
+
+Original game by Johannes Danneker and Remi Verschelde (KOBUGE Games), https://github.com/KOBUGE-Games/moon-dragoon.
