@@ -42,7 +42,8 @@ func hide_info():
 	$info.hide()
 	$info/animation.stop()
 	global.pause(false)
-	Input.set_mouse_mode(Input.MOUSE_MODE_CONFINED)
+	if not OS.has_feature("JavaScript"):
+		Input.set_mouse_mode(Input.MOUSE_MODE_CONFINED)
 
 
 func _process(_delta):
